@@ -1,73 +1,69 @@
-🛍️ Retail Sales Analysis | OIBSIP Internship
-📌 Project Overview
+# Sentiment Analysis Using Python
 
-This project focuses on analyzing retail sales data to identify sales trends, customer purchasing behavior, and product performance. It was completed as part of the Oasis Infobyte Internship (OIBSIP).
+## Project Overview
+This project focuses on analyzing Twitter data and classifying tweets into four sentiment categories: Positive, Negative, Neutral, and Irrelevant using Machine Learning and Natural Language Processing (NLP).
 
-🎯 Objectives
-Analyze retail sales data.
-Understand customer purchasing patterns.
-Identify top-performing product categories.
-Analyze gender-wise sales.
-Explore monthly sales trends.
-Generate meaningful business insights through data visualization.
-🛠️ Technologies Used
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Jupyter Notebook
-📂 Project Structure
-text
-OIBSIP_Retail_Sales_Analysis/
-│
-├── retail_sales_dataset.csv
-├── cleaned_retail_sales.csv
-├── retail_sales_summary.csv
-├── Retail_Sales_Analysis.ipynb
-└── README.md
+## Objective
+The main objective is to understand public opinions and emotions from Twitter text data using Python and Machine Learning techniques.
 
-📊 Analysis Performed
-Data Loading and Exploration
-Data Cleaning
-Missing Values Analysis
-Duplicate Records Removal
-Gender-wise Sales Analysis
-Product Category Analysis
-Customer Age Distribution
-Monthly Sales Analysis
-Customer Spending Analysis
-Data Visualization
-📈 Visualizations
-Gender-wise Sales
-Product Category-wise Sales
-Customer Age Distribution
-Correlation Heatmap
-Monthly Sales Trends
-Customer Spending Patterns
-📁 Dataset
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- NLTK
+- Scikit-learn
+- TF-IDF Vectorizer
+- Logistic Regression
+- Jupyter Notebook
 
-The project uses a retail sales dataset containing customer information, product categories, transaction dates, quantities, and total sales amounts.
+## Dataset
+- `twitter_training.csv`
+- `twitter_validation.csv`
 
-💡 Key Outcomes
-Analyzed overall retail sales performance.
-Identified revenue contribution by product category.
-Explored customer purchasing behavior.
-Visualized sales patterns and trends.
-Generated a summary of important business metrics.
+## Project Workflow
+1. Import Python libraries.
+2. Load datasets.
+3. Perform data cleaning.
+4. Handle missing values and duplicates.
+5. Clean and preprocess tweet text.
+6. Perform Exploratory Data Analysis.
+7. Analyze frequently used words.
+8. Extract features using TF-IDF.
+9. Train Logistic Regression model.
+10. Evaluate model performance.
+11. Predict sentiment for new tweets.
 
-Install the required libraries:
-bash
-pip install pandas numpy matplotlib seaborn jupyter
+## Model Details
+- **Algorithm:** Logistic Regression
+- **Feature Extraction:** TF-IDF Vectorizer
+- **Model Accuracy:** 68%
+- **Sentiment Classes:** Positive, Negative, Neutral, Irrelevant
 
-👨‍💻 Internship
+## Sample Predictions
 
-Organization: Oasis Infobyte
-Internship Program: OIBSIP
-Project: Retail Sales Analysis
+| Tweet | Predicted Sentiment |
+|---|---|
+| I love this game, it is amazing! | Positive |
+| This game is very bad and disappointing | Negative |
+| The game is okay, nothing special | Neutral |
+| I am not interested in this game | Negative |
 
-🏁 Conclusion
+## Project Files
+- `data.ipynb`
+- `cleaned_training_data.csv`
+- `cleaned_validation_data.csv`
+- `sentiment_model.pkl`
+- `tfidf_vectorizer.pkl`
 
-This project demonstrates the use of Python for retail sales data analysis and visualization. It helps transform raw sales data into meaningful insights that can support better business decision-making.
+## Conclusion
+This project demonstrates how Python, NLP, and Machine Learning can be used to analyze Twitter data and classify text into different sentiment categories.
 
-⭐ If you find this project useful, feel free to explore the repository!
+The trained model achieved 68% accuracy and successfully predicted sentiments for sample tweets.
+
+## Author
+**Arti Shivde**
+
+## Internship Project
+Oasis Infobyte (OIBSIP) – Data Analytics Internship
